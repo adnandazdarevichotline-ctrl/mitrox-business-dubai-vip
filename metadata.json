@@ -1,0 +1,6 @@
+{
+  "name": "MITROX Business Dubai",
+  "description": "VIP UAE company formation, residency visa advisory, instant setup cost calculator, free 5-day Dubai executive guide, and luxury vehicle concierge referral in 8 languages.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
